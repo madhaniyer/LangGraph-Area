@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# macOS resource forks
+._*
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Environment variables
+.env
+
+# Chainlit
+.chainlit/translations/
+.files/
+
+# Byte-compiled
+*.egg-info/
+dist/
+build/
